@@ -1,0 +1,4 @@
+*{box-sizing:border-box}html,body,#root{height:100%}body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans","Apple Color Emoji","Segoe UI Emoji";background:#0c0d10;color:#e9eef4}
+.btn{border:0;padding:.65rem 1rem;border-radius:10px;background:#2f6feb;color:#fff;font-weight:600;cursor:pointer}.btn:hover{filter:brightness(1.1)}.btn:active{transform:translateY(1px)}
+.btn--ghost{background:transparent;color:#cbd5e1;border:1px solid #3b3f46}.btn--danger{background:#e11d48}
+.chip{border:1px solid #3b3f46;background:#141822;color:#d1d5db;padding:.4rem .75rem;border-radius:999px;cursor:pointer}.chip--active{background:#2f6feb;color:#fff;border-color:transparent}
