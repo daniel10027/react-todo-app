@@ -348,4 +348,4 @@ The `build/` folder contains static files for deployment on:
 
 This project is provided for educational purposes.
 You are free to use, modify, and distribute it for personal or academic use.
-For commercial use, ensure proper legal compliance and attribution.
+For commercial use, ensure proper legal compliance and attribution.# react-todo-app
